@@ -1,207 +1,234 @@
-<h1 align="center">
-  <b>Hi, I'm Azeem Aslam</b>
-</h1>
-
-<h2 align="center">Computer Vision | NLP | Deep Learning | AI Automation</h2>
-
-<h3 align="center">AI Engineer &#124; MSc, University of Salford &#124; Open to Freelance Projects</h3>
-
-<h3 align="center">
-  <b>I build practical AI systems for healthcare, veterinary science, manufacturing, automation, and NLP products.</b><br/>
-  My work focuses on computer vision, medical imaging, segmentation, natural language processing,
-  explainable AI, and deployable ML applications.
-</h3>
-
+<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=azeem-aslam-ch&label=Profile%20Views&color=0ea5e9&style=for-the-badge" alt="Profile Views"/>
-  <a href="https://azeemaslam.com/" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Now-7c3aed?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="https://linkedin.com/in/azeemaslam1" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</p>
-
----
-
-<h1>About Me</h1>
-
-<h3>I am a Computer Vision and Deep Learning Engineer with a strong interest in scientific AI systems. I work across the full pipeline: dataset preparation, annotation strategy, model training, evaluation, deployment, and technical reporting.</h3>
-
-<h3>My current focus areas are:</h3>
-
-<h3>- Medical and veterinary imaging AI</h3>
-<h3>- Natural Language Processing, LLM apps, and AI agents</h3>
-<h3>- YOLO-based object detection and instance segmentation</h3>
-<h3>- Explainable AI for real-world decision support</h3>
-<h3>- Streamlit, FastAPI, Docker, and cloud deployment</h3>
-<h3>- Research documentation and professional technical reports</h3>
-
----
-
-<h1>Technical Stack</h1>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,js,ts,r,html,css,react,nextjs,tailwind,pytorch,tensorflow,opencv,sklearn,anaconda,fastapi,postgres,mongodb,redis,rabbitmq,docker,nginx,selenium,linux,git,github,githubactions,vercel,netlify,vscode,powershell&perline=11" alt="Technical stack icons"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0ea5e9,100:7c3aed&height=220&section=header&text=Azeem%20Aslam&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20Computer%20Vision%20%E2%80%A2%20NLP&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Azeem Aslam"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Computer%20Vision-YOLOv8%20%2F%20YOLO11%20%28Ultralytics%29%20%7C%20OpenCV%20%7C%20MediaPipe%20%7C%20Grad--CAM%20%7C%20Roboflow-0f172a?style=flat-square&labelColor=111827&color=38bdf8" alt="Computer Vision"/>
-  <img src="https://img.shields.io/badge/Deep%20Learning-PyTorch%20%7C%20TensorFlow%20%7C%20Transformers%20%7C%20scikit--learn-0f172a?style=flat-square&labelColor=111827&color=0ea5e9" alt="Deep Learning"/>
-  <img src="https://img.shields.io/badge/NLP%20%2F%20LLM-Hugging%20Face%20%7C%20XLM--RoBERTa%20%7C%20OpenAI%20API%20%7C%20Ollama%20%7C%20faster--whisper-0f172a?style=flat-square&labelColor=111827&color=06b6d4" alt="NLP / LLM"/>
-  <img src="https://img.shields.io/badge/Data-Pandas%20%7C%20NumPy%20%7C%20SciPy%20%7C%20Polars%20%7C%20Apache%20Spark%20%7C%20Power%20BI-0f172a?style=flat-square&labelColor=111827&color=14b8a6" alt="Data"/>
-  <img src="https://img.shields.io/badge/Backend-FastAPI%20%7C%20Pydantic%20%7C%20SQLAlchemy%20%7C%20Alembic%20%7C%20JWT%20Auth%20%7C%20WebSockets-0f172a?style=flat-square&labelColor=111827&color=22c55e" alt="Backend"/>
-  <img src="https://img.shields.io/badge/Databases%20%2F%20Queues-PostgreSQL%20%7C%20MongoDB%20%7C%20Redis%20%7C%20RabbitMQ-0f172a?style=flat-square&labelColor=111827&color=84cc16" alt="Databases / Queues"/>
-  <img src="https://img.shields.io/badge/Frontend%20%2F%20Apps-Streamlit%20%7C%20Next.js%20%7C%20React%20%7C%20Tailwind%20CSS-0f172a?style=flat-square&labelColor=111827&color=eab308" alt="Frontend / Apps"/>
-  <img src="https://img.shields.io/badge/Automation%20%2F%20Scraping-Selenium%20%7C%20Playwright%20%7C%20BeautifulSoup%20%7C%20n8n%20%7C%20Pytest-0f172a?style=flat-square&labelColor=111827&color=f97316" alt="Automation / Scraping"/>
-  <img src="https://img.shields.io/badge/DevOps%20%2F%20Deploy-Docker%20Compose%20%7C%20Nginx%20%7C%20Streamlit%20Cloud%20%7C%20HF%20Spaces%20%7C%20Vercel%20%7C%20Netlify-0f172a?style=flat-square&labelColor=111827&color=ef4444" alt="DevOps / Deploy"/>
-  <img src="https://img.shields.io/badge/Reporting-Matplotlib%20%7C%20Plotly%20%7C%20fpdf2%20%7C%20ReportLab%20%7C%20python--docx-0f172a?style=flat-square&labelColor=111827&color=8b5cf6" alt="Reporting"/>
-</p>
-
----
-
-<h1>Featured Projects</h1>
-
-<h2>1. Fall Detection for Patient Safety - MSc Dissertation</h2>
-
-<h3>Real-time fall detection dashboard for elderly and patient care, built for my MSc dissertation at the University of Salford.</h3>
-
-<h3>Highlights</h3>
-
-<h3>- YOLO-Pose pipeline for person detection and 17-point skeletal tracking in a single pass</h3>
-<h3>- Heuristic fall scoring from vertical velocity, posture angle, and aspect ratio</h3>
-<h3>- Weighted 0-100% fall probability with live alerts</h3>
-<h3>- Comparative analysis of YOLO-Pose and MediaPipe approaches</h3>
-
-<h3><a href="https://falldetectionpipeline.streamlit.app/">Live App</a> | <a href="https://github.com/azeem-aslam-ch/falldetectionpipeline">Repository</a></h3>
-
----
-
-<h2>2. OvaPredict AI - Buffalo Oocyte Maturation Prediction</h2>
-
-<h3>AI-based research system for predicting buffalo oocyte maturation from brightfield microscopy images of cumulus-oocyte complexes.</h3>
-
-<h3>Highlights</h3>
-
-<h3>- YOLOv8s-seg instance segmentation for COC microscopy images</h3>
-<h3>- Direct classification pipeline: mature vs not mature</h3>
-<h3>- Research pipeline: YOLO segmentation plus Random Forest feature analysis</h3>
-<h3>- 52 morphological features from COC, oocyte, zona, and cumulus regions</h3>
-<h3>- Professional PDF reports with KPI cards, charts, confusion matrices, and feature importance</h3>
-<h3>- Live Streamlit deployment for image upload and prediction</h3>
-
-<h3><a href="https://ova-predict-ai.streamlit.app/">Live App</a> | Source code private (research project)</h3>
-
----
-
-<h2>3. CSU Sentiment Analysis - Police Public Sentiment Intelligence</h2>
-
-<h3>Production backend system for the Chief Minister's Crime Surveillance Unit (CSU), Punjab. It monitors public sentiment about police services across social media, runs multilingual AI sentiment analysis, raises alerts, and serves analytics through a FastAPI backend.</h3>
-
-<h3>Highlights</h3>
-
-<h3>- Processes public posts/comments from Facebook, X/Twitter, Instagram, TikTok, and YouTube</h3>
-<h3>- Multilingual NLP pipeline for English, Urdu, Roman Urdu, and Punjabi/Shahmukhi</h3>
-<h3>- XLM-RoBERTa transformer sentiment model plus rule-based analysis</h3>
-<h3>- Local LLM (Ollama) narrative insight generation</h3>
-<h3>- MongoDB storage, RabbitMQ queues, FastAPI REST API, alerts, dashboard analytics</h3>
-
-<h3>Source code private (government client project)</h3>
-
----
-
-<h2>4. Car Damage Segmentation and Cost Estimator</h2>
-
-<h3>Detects, segments, and cost-estimates car body damage from photos.</h3>
-
-<h3>Highlights</h3>
-
-<h3>- YOLOv8-seg instance segmentation for dent, scratch, peeled paint, and broken parts</h3>
-<h3>- Damage area measurement turned into a repair cost estimate</h3>
-<h3>- FastAPI backend, Streamlit frontend, Docker Compose deployment</h3>
-
-<h3><a href="https://github.com/azeem-aslam-ch/Car-Damage-Seg-Estimator">Repository</a></h3>
-
----
-
-<h2>5. Chest X-Ray Diagnostic Assistant</h2>
-
-<h3>A Streamlit and PyTorch application for multi-disease chest X-ray classification with Grad-CAM visual explanations.</h3>
-
-<h3>Features</h3>
-
-<h3>- Upload PNG, JPG, or DICOM images</h3>
-<h3>- Predict Normal, COVID, Lung Opacity, or Viral Pneumonia</h3>
-<h3>- Generate Grad-CAM heatmaps for explainability</h3>
-
-<h3><a href="https://chest-xray-app-mfawfpdbjakjdr7bsotynh.streamlit.app/">Live App</a> | <a href="https://github.com/azeem-aslam-ch/chest-xray-assignment">Repository</a> | <a href="https://drive.google.com/file/d/1JLddmWmofxj8fIjVzbu1iZlF8XQt8B2Z/view?usp=drive_link">Trained Model</a></h3>
-
----
-
-<h2>6. VisionOps - Real-Time Vision Platform</h2>
-
-<h3>A modular object detection and tracking platform for surveillance and industrial analytics, with separate inference (data plane) and API (control plane) services connected through Redis.</h3>
-
-<h3><a href="https://github.com/azeem-aslam-ch/Project-1-Real-Time-Vision-System">Repository</a></h3>
-
----
-
-<h2>7. Azeem Aslam AI Agent - NLP Customer Support Platform</h2>
-
-<h3>A production-style LLM customer support chatbot built with FastAPI, a modern frontend, Docker, Nginx, and the OpenAI API.</h3>
-
-<h3>Features</h3>
-
-<h3>- Custom AI persona powered by the OpenAI API</h3>
-<h3>- Prompt-engineered responses with a domain-specific assistant flow</h3>
-<h3>- Asynchronous FastAPI backend with Pydantic validation</h3>
-<h3>- Dockerized multi-container workflow</h3>
-
-<h3><a href="https://azeembot.netlify.app/">Live Demo</a> | <a href="https://github.com/azeem-aslam-ch/ai-chatbot">Repository</a></h3>
-
----
-
-<h1>More Projects</h1>
-
-<h3><a href="https://3dprintingdefectdetection.streamlit.app/">Additive Manufacturing Defect Detection</a> - YOLO detection of cracking, stringing, and layer shifting in 3D prints</h3>
-<h3><a href="https://huggingface.co/spaces/azeemaslam/vehicle-detector">Two-Wheeler Vehicle Classification</a> - YOLOv8 app on Hugging Face Spaces (<a href="https://github.com/azeem-aslam-ch/two-wheeler-vehicle-detection_app-">code</a>)</h3>
-<h3><a href="https://github.com/azeem-aslam-ch/Medical-imaging-with-YOLOv9-">Brain Tumor Detection</a> - MRI tumor detection with YOLOv8 and YOLOv9</h3>
-<h3><a href="https://github.com/azeem-aslam-ch/industrial_object_detection-">PPE Detection</a> - Helmets, vests, gloves, and glasses in industrial sites</h3>
-<h3><a href="https://github.com/azeem-aslam-ch/phone_user_detection">Active Phone User Detection</a> - YOLOv8 + MediaPipe hand-held phone usage detection</h3>
-<h3><a href="https://github.com/azeem-aslam-ch/DenoisingAutoencode">Denoising Autoencoder</a> - PyTorch image denoising</h3>
-<h3><a href="https://github.com/azeem-aslam-ch/Clinical_Trial-Insights">Clinical Trial Insights</a> - Clinical trial analysis with Apache Spark</h3>
-
----
-
-<h1>GitHub Stats</h1>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=azeem-aslam-ch&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="70%"/>
+  <a href="https://azeemaslam.com/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=640&lines=Computer+Vision+%26+Deep+Learning+Engineer;Medical+%26+Veterinary+Imaging+AI;Multilingual+NLP+%7C+LLM+Apps+%7C+AI+Agents;From+dataset+to+deployed+product" alt="Typing SVG"/>
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=azeem-aslam-ch&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Graph" width="98%"/>
+  <a href="https://azeemaslam.com/"><img src="https://img.shields.io/badge/Portfolio-azeemaslam.com-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://linkedin.com/in/azeemaslam1"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.kaggle.com/awaisaslam1"><img src="https://img.shields.io/badge/Kaggle-Profile-20beff?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
+  <a href="mailto:azeem.aslam91@yahoo.com"><img src="https://img.shields.io/badge/Email-Contact-ea4335?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Open%20to-Freelance-22c55e?style=for-the-badge&logo=upwork&logoColor=white" alt="Open to freelance"/>
 </p>
 
----
+<!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
+## 👨‍💻 About Me
 
-<h1>Let's Connect</h1>
+<table>
+<tr>
+<td width="58%" valign="top">
+
+I'm an **AI Engineer** with an **MSc from the University of Salford**, building practical AI systems
+for **healthcare, veterinary science, manufacturing, public-sector analytics and NLP products**.
+
+I work across the **full pipeline**: dataset preparation → annotation → training → evaluation →
+deployment → technical reporting.
+
+- 🏥 **Medical & veterinary imaging**: detection, segmentation, explainable AI
+- 🗣️ **NLP & LLMs**: multilingual sentiment (Urdu, Roman Urdu, Punjabi), LLM apps, AI agents
+- 🎯 **YOLO**: object detection, pose and instance segmentation
+- 🚀 **Deployment**: FastAPI, Streamlit, Docker, Nginx, cloud
+- 📄 **Research-grade reporting**: PDF reports, charts, technical documentation
+
+</td>
+<td width="42%" valign="top">
+
+```yaml
+name: Azeem Aslam
+role: AI Engineer
+education: MSc, University of Salford
+location: United Kingdom
+focus:
+  - Computer Vision
+  - Medical Imaging AI
+  - Multilingual NLP & LLMs
+  - Explainable AI
+currently: Building AI for public
+           safety & scientific research
+status: Open to freelance projects ✅
+```
+
+</td>
+</tr>
+</table>
+
+<!-- ═══════════════════════════ STACK ═══════════════════════════ -->
+## 🛠️ Tech Stack
 
 <p align="center">
-  <a href="https://linkedin.com/in/azeemaslam1" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-azeemaslam1-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:azeem.aslam91@yahoo.com">
-    <img src="https://img.shields.io/badge/Email-Contact-blue?style=for-the-badge&logo=yahoo&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://www.kaggle.com/awaisaslam1" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Kaggle-awaisaslam1-20beff?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
-  </a>
-  <a href="https://www.azeemaslam.com" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/Website-azeemaslam.com-7c3aed?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"/>
-  </a>
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,ts,r,pytorch,tensorflow,opencv,sklearn,anaconda&perline=10" alt="Languages and ML"/><br/>
+  <img src="https://skillicons.dev/icons?i=fastapi,postgres,mongodb,redis,rabbitmq,docker,nginx,linux,githubactions,selenium&perline=10" alt="Backend and DevOps"/><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,git,github,vercel,netlify,vscode&perline=10" alt="Frontend and tools"/>
 </p>
 
----
+<div align="center">
 
-<h3 align="center"><em>Pushing boundaries with intelligent vision-based systems and AI-powered solutions.</em></h3>
+| 👁️ Computer Vision | 🧠 Deep Learning | 🗣️ NLP / LLM | ⚙️ Backend & Deploy |
+|:---:|:---:|:---:|:---:|
+| YOLOv8 / YOLO11 · OpenCV<br/>MediaPipe · Grad-CAM · Roboflow | PyTorch · TensorFlow<br/>Transformers · scikit-learn | Hugging Face · XLM-RoBERTa<br/>OpenAI API · Ollama · Whisper | FastAPI · Pydantic · Docker<br/>Nginx · Streamlit · HF Spaces |
+| **📊 Data** | **🗄️ Databases & Queues** | **🤖 Automation** | **📄 Reporting** |
+| Pandas · NumPy · SciPy<br/>Polars · Spark · Power BI | PostgreSQL · MongoDB<br/>Redis · RabbitMQ | Selenium · Playwright<br/>BeautifulSoup · n8n · Pytest | Matplotlib · Plotly<br/>ReportLab · fpdf2 · python-docx |
+
+</div>
+
+<!-- ═══════════════════════════ PROJECTS ═══════════════════════════ -->
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧓 Fall Detection for Patient Safety
+<sub>🎓 MSc Dissertation · University of Salford</sub>
+
+Real-time fall detection for elderly and patient care. **YOLO-Pose** tracks 17 skeletal points in
+one pass; a weighted score from velocity, posture angle and aspect ratio gives a **0–100% fall
+probability** with live alerts. Compared against MediaPipe.
+
+![YOLO-Pose](https://img.shields.io/badge/YOLO--Pose-111827?style=flat-square)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-111827?style=flat-square)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+[![Live App](https://img.shields.io/badge/▶_Live_App-0ea5e9?style=for-the-badge)](https://falldetectionpipeline.streamlit.app/)
+[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github)](https://github.com/azeem-aslam-ch/falldetectionpipeline)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔬 OvaPredict AI
+<sub>🐃 Veterinary research · Buffalo oocyte maturation</sub>
+
+Predicts oocyte maturation from brightfield microscopy of cumulus-oocyte complexes.
+**YOLOv8s-seg** instance segmentation, **52 morphological features** with Random Forest analysis,
+and auto-generated **PDF reports** with KPIs, confusion matrices and feature importance.
+
+![YOLOv8-seg](https://img.shields.io/badge/YOLOv8--seg-111827?style=flat-square)
+![Random Forest](https://img.shields.io/badge/Random_Forest-111827?style=flat-square)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+[![Live App](https://img.shields.io/badge/▶_Live_App-0ea5e9?style=for-the-badge)](https://ova-predict-ai.streamlit.app/)
+![Private](https://img.shields.io/badge/🔒_Research_code-private-64748b?style=for-the-badge)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🩻 Chest X-Ray Diagnostic Assistant
+<sub>🏥 Medical imaging · Explainable AI</sub>
+
+Classifies chest X-rays (PNG, JPG or **DICOM**) as Normal, COVID, Lung Opacity or Viral Pneumonia,
+with **Grad-CAM heatmaps** showing where the model looked.
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Grad-CAM](https://img.shields.io/badge/Grad--CAM-111827?style=flat-square)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+[![Live App](https://img.shields.io/badge/▶_Live_App-0ea5e9?style=for-the-badge)](https://chest-xray-app-mfawfpdbjakjdr7bsotynh.streamlit.app/)
+[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github)](https://github.com/azeem-aslam-ch/chest-xray-assignment)
+[![Model](https://img.shields.io/badge/Model-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1JLddmWmofxj8fIjVzbu1iZlF8XQt8B2Z/view?usp=drive_link)
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 Public Sentiment Intelligence
+<sub>🏛️ Government client · Punjab</sub>
+
+Production backend that tracks public sentiment across five social platforms in **English, Urdu,
+Roman Urdu and Punjabi**, using an **XLM-RoBERTa** model, a local LLM for narrative insights,
+real-time alerts and a FastAPI analytics API.
+
+![XLM-RoBERTa](https://img.shields.io/badge/XLM--RoBERTa-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+
+![Private](https://img.shields.io/badge/🔒_Client_code-private-64748b?style=for-the-badge)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🚗 Car Damage Segmentation & Cost Estimator
+<sub>🔧 Insurance & automotive</sub>
+
+Detects and segments **dents, scratches, peeled paint and broken parts**, then turns the damaged
+area into a **repair cost estimate**.
+
+![YOLOv8-seg](https://img.shields.io/badge/YOLOv8--seg-111827?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github)](https://github.com/azeem-aslam-ch/Car-Damage-Seg-Estimator)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎥 VisionOps: Real-Time Vision Platform
+<sub>🏭 Surveillance & industrial analytics</sub>
+
+Modular object detection and tracking platform, with **inference (data plane)** and **API
+(control plane)** as separate services connected through **Redis**.
+
+![YOLO](https://img.shields.io/badge/YOLO-111827?style=flat-square)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github)](https://github.com/azeem-aslam-ch/Project-1-Real-Time-Vision-System)
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>✨ More projects (click to expand)</b></summary>
+<br/>
+
+| Project | What it does | Links |
+|---|---|---|
+| 🤖 **AI Customer Support Agent** | LLM chatbot with a custom persona: FastAPI, OpenAI API, Docker, Nginx | [Demo](https://azeembot.netlify.app/) · [Code](https://github.com/azeem-aslam-ch/ai-chatbot) |
+| 🖨️ **3D-Print Defect Detection** | YOLO detection of cracking, stringing and layer shifting | [Live App](https://3dprintingdefectdetection.streamlit.app/) |
+| 🏍️ **Two-Wheeler Classification** | YOLOv8 app on Hugging Face Spaces | [Space](https://huggingface.co/spaces/azeemaslam/vehicle-detector) · [Code](https://github.com/azeem-aslam-ch/two-wheeler-vehicle-detection_app-) |
+| 🧠 **Brain Tumor Detection** | MRI tumor detection with YOLOv8 and YOLOv9 | [Code](https://github.com/azeem-aslam-ch/Medical-imaging-with-YOLOv9-) |
+| 🦺 **PPE Detection** | Helmets, vests, gloves and glasses on industrial sites | [Code](https://github.com/azeem-aslam-ch/industrial_object_detection-) |
+| 📱 **Active Phone-User Detection** | YOLOv8 + MediaPipe hand-held phone usage | [Code](https://github.com/azeem-aslam-ch/phone_user_detection) |
+| 🧹 **Denoising Autoencoder** | PyTorch image denoising | [Code](https://github.com/azeem-aslam-ch/DenoisingAutoencode) |
+| 💊 **Clinical Trial Insights** | Clinical trial analysis with Apache Spark | [Code](https://github.com/azeem-aslam-ch/Clinical_Trial-Insights) |
+
+</details>
+
+<!-- ═══════════════════════════ STATS ═══════════════════════════ -->
+## 📈 GitHub Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=azeem-aslam-ch&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=7C3AED&currStreakLabel=38BDF8" alt="GitHub streak" width="70%"/>
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/0ea5e9/azeem-aslam-ch" alt="Contribution chart" width="95%"/>
+</p>
+
+<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+## 🤝 Let's Build Something
+
+<p align="center">
+  <b>Have a computer vision, medical imaging or NLP problem? I'm open to freelance and research collaborations.</b><br/><br/>
+  <a href="mailto:azeem.aslam91@yahoo.com"><img src="https://img.shields.io/badge/Hire_Me-Get_in_touch-7c3aed?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Hire me"/></a>
+  <a href="https://linkedin.com/in/azeemaslam1"><img src="https://img.shields.io/badge/LinkedIn-azeemaslam1-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://azeemaslam.com/"><img src="https://img.shields.io/badge/Website-azeemaslam.com-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=azeem-aslam-ch&label=Profile%20Views&color=0ea5e9&style=flat-square" alt="Profile views"/>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:0ea5e9,100:0f172a&height=120&section=footer" width="100%" alt=""/>
+</p>
