@@ -10,17 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://azeemaslam.com/"><img src="https://img.shields.io/badge/Portfolio-azeemaslam.com-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://linkedin.com/in/azeemaslam1"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.kaggle.com/awaisaslam1"><img src="https://img.shields.io/badge/Kaggle-Profile-20beff?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
-  <a href="https://huggingface.co/azeemaslam"><img src="https://img.shields.io/badge/Hugging_Face-Spaces-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/></a>
-  <a href="mailto:azeem.aslam91@yahoo.com"><img src="https://img.shields.io/badge/Email-Contact-ea4335?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/></a>
+  <a href="https://azeemaslam.com/"><img src="https://img.shields.io/badge/azeemaslam.com-1e293b?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="Portfolio"/></a>
+  <a href="mailto:azeem.aslam91@yahoo.com"><img src="https://img.shields.io/badge/Email-1e293b?style=for-the-badge&logo=maildotru&logoColor=38bdf8" alt="Email"/></a>
+  <a href="https://linkedin.com/in/azeemaslam1"><img src="https://img.shields.io/badge/LinkedIn-1e293b?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn"/></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/🎓_MSc-University_of_Salford-0f172a?style=flat-square&labelColor=0ea5e9" alt="MSc"/>
-  <img src="https://img.shields.io/badge/📍_Based_in-United_Kingdom-0f172a?style=flat-square&labelColor=7c3aed" alt="UK"/>
-  <img src="https://img.shields.io/badge/💼_Status-Open_to_Freelance-0f172a?style=flat-square&labelColor=22c55e" alt="Open to freelance"/>
+  <sub>🎓 MSc, University of Salford &nbsp;·&nbsp; 📍 United Kingdom &nbsp;·&nbsp; 💼 Open to freelance</sub>
 </p>
 
 <!-- ═════════════════════════════ HIGHLIGHTS ═════════════════════════════ -->
@@ -133,89 +129,89 @@ PDF reporting.
 <tr>
 <td align="right" width="22%"><b>👁️ Computer Vision</b></td>
 <td>
-<img src="https://img.shields.io/badge/Ultralytics_YOLO-111F68?style=for-the-badge&logo=ultralytics&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=mediapipe&logoColor=white"/>
-<img src="https://img.shields.io/badge/Roboflow-6706CE?style=for-the-badge&logo=roboflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/Grad--CAM-334155?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Faster_R--CNN-334155?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DICOM-334155?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Ultralytics_YOLO-1e293b?style=for-the-badge&logo=ultralytics&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenCV-1e293b?style=for-the-badge&logo=opencv&logoColor=white"/>
+<img src="https://img.shields.io/badge/MediaPipe-1e293b?style=for-the-badge&logo=mediapipe&logoColor=white"/>
+<img src="https://img.shields.io/badge/Roboflow-1e293b?style=for-the-badge&logo=roboflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/Grad--CAM-1e293b?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Faster_R--CNN-1e293b?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DICOM-1e293b?style=for-the-badge"/>
 </td>
 </tr>
 <tr>
 <td align="right"><b>🧠 Machine & Deep Learning</b></td>
 <td>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LightGBM-9ACD32?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PyTorch-1e293b?style=for-the-badge&logo=pytorch&logoColor=white"/>
+<img src="https://img.shields.io/badge/TensorFlow-1e293b?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/scikit--learn-1e293b?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/XGBoost-1e293b?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LightGBM-1e293b?style=for-the-badge"/>
 </td>
 </tr>
 <tr>
 <td align="right"><b>🗣️ NLP & LLMs</b></td>
 <td>
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/XLM--RoBERTa-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/faster--whisper-334155?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Hugging_Face-1e293b?style=for-the-badge&logo=huggingface&logoColor=white"/>
+<img src="https://img.shields.io/badge/XLM--RoBERTa-1e293b?style=for-the-badge&logo=huggingface&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenAI_API-1e293b?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ollama-1e293b?style=for-the-badge&logo=ollama&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangGraph-1e293b?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/faster--whisper-1e293b?style=for-the-badge"/>
 </td>
 </tr>
 <tr>
 <td align="right"><b>⚙️ Backend & APIs</b></td>
 <td>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white"/>
-<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
-<img src="https://img.shields.io/badge/WebSockets-334155?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FastAPI-1e293b?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pydantic-1e293b?style=for-the-badge&logo=pydantic&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQLAlchemy-1e293b?style=for-the-badge&logo=sqlalchemy&logoColor=white"/>
+<img src="https://img.shields.io/badge/JWT-1e293b?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
+<img src="https://img.shields.io/badge/WebSockets-1e293b?style=for-the-badge"/>
 </td>
 </tr>
 <tr>
 <td align="right"><b>🗄️ Data, Databases & Queues</b></td>
 <td>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Polars-CD792C?style=for-the-badge&logo=polars&logoColor=white"/>
-<img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
-<img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white"/>
-<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-1e293b?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Polars-1e293b?style=for-the-badge&logo=polars&logoColor=white"/>
+<img src="https://img.shields.io/badge/Apache_Spark-1e293b?style=for-the-badge&logo=apachespark&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-1e293b?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-1e293b?style=for-the-badge&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/Redis-1e293b?style=for-the-badge&logo=redis&logoColor=white"/>
+<img src="https://img.shields.io/badge/RabbitMQ-1e293b?style=for-the-badge&logo=rabbitmq&logoColor=white"/>
+<img src="https://img.shields.io/badge/Qdrant-1e293b?style=for-the-badge&logo=qdrant&logoColor=white"/>
 </td>
 </tr>
 <tr>
 <td align="right"><b>🚀 DevOps & Deployment</b></td>
 <td>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streamlit_Cloud-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/HF_Spaces-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-1e293b?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Nginx-1e293b?style=for-the-badge&logo=nginx&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-1e293b?style=for-the-badge&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit_Cloud-1e293b?style=for-the-badge&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/HF_Spaces-1e293b?style=for-the-badge&logo=huggingface&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vercel-1e293b?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Netlify-1e293b?style=for-the-badge&logo=netlify&logoColor=white"/>
 </td>
 </tr>
 <tr>
 <td align="right"><b>🤖 Automation & Testing</b></td>
 <td>
-<img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white"/>
-<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
-<img src="https://img.shields.io/badge/BeautifulSoup-334155?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white"/>
+<img src="https://img.shields.io/badge/Selenium-1e293b?style=for-the-badge&logo=selenium&logoColor=white"/>
+<img src="https://img.shields.io/badge/Playwright-1e293b?style=for-the-badge&logo=playwright&logoColor=white"/>
+<img src="https://img.shields.io/badge/BeautifulSoup-1e293b?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/n8n-1e293b?style=for-the-badge&logo=n8n&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pytest-1e293b?style=for-the-badge&logo=pytest&logoColor=white"/>
 </td>
 </tr>
 <tr>
 <td align="right"><b>📊 Visualization & Reporting</b></td>
 <td>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/ReportLab-334155?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/python--docx-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-1e293b?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Plotly-1e293b?style=for-the-badge&logo=plotly&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power_BI-1e293b?style=for-the-badge&logo=powerbi&logoColor=white"/>
+<img src="https://img.shields.io/badge/ReportLab-1e293b?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/python--docx-1e293b?style=for-the-badge&logo=microsoftword&logoColor=white"/>
 </td>
 </tr>
 </table>
@@ -236,12 +232,12 @@ Real-time fall detection for elderly and patient care. **YOLO-Pose** tracks 17 s
 one pass; a weighted score from velocity, posture angle and aspect ratio gives a **0–100% fall
 probability** with live alerts. Benchmarked against MediaPipe.
 
-![YOLO-Pose](https://img.shields.io/badge/YOLO--Pose-111F68?style=flat-square)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![YOLO-Pose](https://img.shields.io/badge/YOLO--Pose-1e293b?style=flat-square)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-1e293b?style=flat-square)
+![Streamlit](https://img.shields.io/badge/Streamlit-1e293b?style=flat-square&logo=streamlit&logoColor=white)
 
-[![Live App](https://img.shields.io/badge/▶_Live_App-0ea5e9?style=for-the-badge)](https://falldetectionpipeline.streamlit.app/)
-[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github)](https://github.com/azeem-aslam-ch/falldetectionpipeline)
+[![Live App](https://img.shields.io/badge/▶_Live_App-0284c7?style=for-the-badge)](https://falldetectionpipeline.streamlit.app/)
+[![Code](https://img.shields.io/badge/Code-1e293b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/azeem-aslam-ch/falldetectionpipeline)
 
 </td>
 <td width="50%" valign="top">
@@ -253,12 +249,12 @@ Predicts oocyte maturation from brightfield microscopy of cumulus-oocyte complex
 **YOLOv8s-seg** instance segmentation, **52 morphological features** with Random Forest analysis,
 and auto-generated **PDF reports** with KPIs, confusion matrices and feature importance.
 
-![YOLOv8-seg](https://img.shields.io/badge/YOLOv8--seg-111F68?style=flat-square)
-![Random Forest](https://img.shields.io/badge/Random_Forest-F7931E?style=flat-square)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![YOLOv8-seg](https://img.shields.io/badge/YOLOv8--seg-1e293b?style=flat-square)
+![Random Forest](https://img.shields.io/badge/Random_Forest-1e293b?style=flat-square)
+![Streamlit](https://img.shields.io/badge/Streamlit-1e293b?style=flat-square&logo=streamlit&logoColor=white)
 
-[![Live App](https://img.shields.io/badge/▶_Live_App-0ea5e9?style=for-the-badge)](https://ova-predict-ai.streamlit.app/)
-![Private](https://img.shields.io/badge/🔒_Research_code-private-64748b?style=for-the-badge)
+[![Live App](https://img.shields.io/badge/▶_Live_App-0284c7?style=for-the-badge)](https://ova-predict-ai.streamlit.app/)
+![Private](https://img.shields.io/badge/🔒_Research_code-private-334155?style=for-the-badge)
 
 </td>
 </tr>
@@ -271,13 +267,13 @@ and auto-generated **PDF reports** with KPIs, confusion matrices and feature imp
 Classifies chest X-rays (PNG, JPG or **DICOM**) as Normal, COVID, Lung Opacity or Viral Pneumonia,
 with **Grad-CAM heatmaps** that show where the model looked.
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Grad-CAM](https://img.shields.io/badge/Grad--CAM-334155?style=flat-square)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-1e293b?style=flat-square&logo=pytorch&logoColor=white)
+![Grad-CAM](https://img.shields.io/badge/Grad--CAM-1e293b?style=flat-square)
+![Streamlit](https://img.shields.io/badge/Streamlit-1e293b?style=flat-square&logo=streamlit&logoColor=white)
 
-[![Live App](https://img.shields.io/badge/▶_Live_App-0ea5e9?style=for-the-badge)](https://chest-xray-app-mfawfpdbjakjdr7bsotynh.streamlit.app/)
-[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github)](https://github.com/azeem-aslam-ch/chest-xray-assignment)
-[![Model](https://img.shields.io/badge/Model-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1JLddmWmofxj8fIjVzbu1iZlF8XQt8B2Z/view?usp=drive_link)
+[![Live App](https://img.shields.io/badge/▶_Live_App-0284c7?style=for-the-badge)](https://chest-xray-app-mfawfpdbjakjdr7bsotynh.streamlit.app/)
+[![Code](https://img.shields.io/badge/Code-1e293b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/azeem-aslam-ch/chest-xray-assignment)
+[![Model](https://img.shields.io/badge/Model-1e293b?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1JLddmWmofxj8fIjVzbu1iZlF8XQt8B2Z/view?usp=drive_link)
 
 </td>
 <td width="50%" valign="top">
@@ -289,12 +285,12 @@ Production backend that tracks public sentiment across five social platforms in 
 Roman Urdu and Punjabi**, using an **XLM-RoBERTa** model, a local LLM for narrative insights,
 real-time alerts and a FastAPI analytics API.
 
-![XLM-RoBERTa](https://img.shields.io/badge/XLM--RoBERTa-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+![XLM-RoBERTa](https://img.shields.io/badge/XLM--RoBERTa-1e293b?style=flat-square&logo=huggingface&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-1e293b?style=flat-square&logo=fastapi&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-1e293b?style=flat-square&logo=mongodb&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-1e293b?style=flat-square&logo=rabbitmq&logoColor=white)
 
-![Private](https://img.shields.io/badge/🔒_Client_code-private-64748b?style=for-the-badge)
+![Private](https://img.shields.io/badge/🔒_Client_code-private-334155?style=for-the-badge)
 
 </td>
 </tr>
@@ -307,11 +303,11 @@ real-time alerts and a FastAPI analytics API.
 Detects and segments **dents, scratches, peeled paint and broken parts**, then converts the
 damaged area into a **repair cost estimate**.
 
-![YOLOv8-seg](https://img.shields.io/badge/YOLOv8--seg-111F68?style=flat-square)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![YOLOv8-seg](https://img.shields.io/badge/YOLOv8--seg-1e293b?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-1e293b?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-1e293b?style=flat-square&logo=docker&logoColor=white)
 
-[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github)](https://github.com/azeem-aslam-ch/Car-Damage-Seg-Estimator)
+[![Code](https://img.shields.io/badge/Code-1e293b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/azeem-aslam-ch/Car-Damage-Seg-Estimator)
 
 </td>
 <td width="50%" valign="top">
@@ -322,11 +318,11 @@ damaged area into a **repair cost estimate**.
 Modular object detection and tracking platform, with **inference (data plane)** and **API
 (control plane)** as separate services connected through **Redis**.
 
-![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-1e293b?style=flat-square)
+![Redis](https://img.shields.io/badge/Redis-1e293b?style=flat-square&logo=redis&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-1e293b?style=flat-square&logo=streamlit&logoColor=white)
 
-[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github)](https://github.com/azeem-aslam-ch/Project-1-Real-Time-Vision-System)
+[![Code](https://img.shields.io/badge/Code-1e293b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/azeem-aslam-ch/Project-1-Real-Time-Vision-System)
 
 </td>
 </tr>
@@ -371,9 +367,9 @@ Modular object detection and tracking platform, with **inference (data plane)** 
   <b>Have a computer vision, medical imaging or NLP problem?</b><br/>
   I'm open to <b>freelance projects</b> and <b>research collaborations</b>.
   <br/><br/>
-  <a href="mailto:azeem.aslam91@yahoo.com"><img src="https://img.shields.io/badge/Hire_Me-Get_in_touch-7c3aed?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Hire me"/></a>
-  <a href="https://linkedin.com/in/azeemaslam1"><img src="https://img.shields.io/badge/LinkedIn-azeemaslam1-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://azeemaslam.com/"><img src="https://img.shields.io/badge/Website-azeemaslam.com-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+  <a href="mailto:azeem.aslam91@yahoo.com"><img src="https://img.shields.io/badge/Email_Me-0284c7?style=for-the-badge&logo=maildotru&logoColor=white" alt="Hire me"/></a>
+  <a href="https://linkedin.com/in/azeemaslam1"><img src="https://img.shields.io/badge/LinkedIn-1e293b?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn"/></a>
+  <a href="https://azeemaslam.com/"><img src="https://img.shields.io/badge/azeemaslam.com-1e293b?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="Website"/></a>
 </p>
 
 <p align="center">
