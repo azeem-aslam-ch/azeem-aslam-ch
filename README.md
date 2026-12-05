@@ -52,8 +52,27 @@ What sets my work apart:
 - ✅ **Clear communication**: polished PDF reports and dashboards for non-technical stakeholders
 
 </td>
-<td width="42%" align="center" valign="middle">
-  <img src="assets/azeem-aslam.jpg" alt="Azeem Aslam" width="280"/>
+<td width="42%" valign="top">
+
+```yaml
+name:       Azeem Aslam
+role:       AI Engineer
+education:  MSc, University of Salford
+location:   United Kingdom
+
+focus:
+  - Computer Vision (YOLO, segmentation)
+  - Medical & Veterinary Imaging
+  - Multilingual NLP & LLM Agents
+  - Explainable & Trustworthy AI
+
+currently:
+  - AI for public safety analytics
+  - ML for materials science
+
+status: Open to freelance ✅
+```
+
 </td>
 </tr>
 </table>
